@@ -55,40 +55,7 @@ These steps can be repeated whenever you connect the Pico.
 
 6.  The code should now run on the Raspberry Pi Pico.
 
-## 3. Use the previous undergraduate's code
-
-After completing the setup above:
-
-1.  Change the selected port to the Pico's serial device. In the
-    original instructions, the example port was:
-
-    ``` text
-    /dev/cu.usbmodem1101
-    ```
-
-    The device list showed several connected RP2040-compatible boards,
-    so your port name may be different. Select the entry corresponding
-    to your Pico.
-
-2.  Open **Tools → Serial Monitor**.
-
-This allows you to make selections and use the built-in user interface
-through a terminal.
-
-A graphical user interface (GUI) is also being developed to make the
-code easier to use and to provide built-in help about the available
-options.
-
-## 4. Useful reminders
-
--   Whenever you change the code, **save it and upload it to the Pico
-    again**.
--   The original instructions say to use **BOOTSEL** to reset the Pico
-    each time you re-upload.
--   After uploading the code, select the newly available device. Its
-    name may be a long device identifier and can vary between computers.
-
-## 5. Run the Python GUI
+## 3. Running the Python GUI
 
 These instructions apply to the GUI before it has been packaged as a
 standalone executable.
@@ -115,3 +82,12 @@ standalone executable.
 
 6.  The GUI should appear after approximately two seconds. You can then
     start using it.
+
+    ## Useful reminders
+
+-   Whenever you change the code, **save it and upload it to the Pico
+    again**.
+-   The original instructions say to use **BOOTSEL** to reset the Pico
+    each time you re-upload.
+-   After uploading the code, select the newly available device. Its
+    name may be a long device identifier and can vary between computers.
